@@ -1,1 +1,1 @@
-[![Image](b-popup-bl.png)](http://your Link Here.com "Description")
+[Как разрабатывать сайт](site/how-to-contribute)
