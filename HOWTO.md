@@ -1,7 +1,7 @@
 ### Workflow
 1. All new commits should land into `dev` branch.
-2. The most save way to test new feature on Islands is to create new branch on top of `support/2.x` and cherry-pick needed commits from `dev`.
-3. After successful testing and having 100% confidence that it's backward compatible, feature may be ported to support branches. If you are not sure about necessity of some features in old support branches — don't port until explicit demand.
+2. The most safe way to test new feature on `islands-*` is to create a new branch on top of the `support/2.x` and cherry-pick needed commits from `dev`.
+3. After successful testing and having 100% confidence that it's backward compatible, feature may be ported to `support/*` branches. If you are not sure about necessity of some features in old `support/*` branches — don't port until explicit demand.
 
 ### New version release
 1. We use semver. Decide what version you're going to release.
